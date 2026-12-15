@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "language": "en",
+  "webFramework": "angular",
+  "layout": "sidebar",
+  "colors": { "background": "#f6f4ee", "text": "#293c32", "accent": "#b36a42" },
+  "size": "16px"
+}

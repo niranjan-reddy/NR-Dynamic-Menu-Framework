@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "language": "en",
+  "webFramework": "any",
+  "layout": "sidebar",
+  "colors": { "background": "#182234", "text": "#ffffff", "accent": "#85b7ff" },
+  "size": "16px"
+}

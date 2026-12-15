@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "items": [
+    { "id": "home", "label": "Home", "href": "/" },
+    {
+      "id": "products",
+      "label": "Products",
+      "icon": "📦",
+      "children": [
+        { "id": "catalog", "label": "Catalog", "href": "/products" },
+        { "id": "featured", "label": "Featured", "href": "/products/featured" }
+      ]
+    }
+  ]
+}

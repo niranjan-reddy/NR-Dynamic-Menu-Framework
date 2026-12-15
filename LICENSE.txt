@@ -1,0 +1,82 @@
+NR'S DYNAMIC MENU FRAMEWORK PROPRIETARY LICENSE
+
+Copyright in NR's Dynamic Menu Framework is held by its respective copyright
+owner (the "Licensor"). All rights are reserved except as expressly granted
+below. This license applies to the framework's source code, binaries and
+documentation (the "Software"), not to third-party components governed by
+their own licenses.
+
+1. ACCEPTANCE AND PERMITTED USE
+
+By exercising the permissions below, you agree to these terms. The Licensor
+grants you a non-exclusive, worldwide, royalty-free license to use, copy and
+modify the Software for personal use or for not-for-profit purposes, subject
+to this license. Not-for-profit purposes means activities undertaken by a
+not-for-profit organization for its noncommercial mission, without commercial
+benefit. Personal use means use by an individual for private, noncommercial
+purposes. A use is not permitted under this grant merely because it generates
+no revenue.
+
+You may include the Software, including modifications, in applications used
+for those permitted purposes and distribute it as part of those applications,
+provided recipients receive a copy of this license and the Software remains
+subject to its terms. No other redistribution is permitted without the
+Licensor's prior written permission, except as required to contribute changes
+under section 3.
+
+2. COMMERCIAL AND ENTERPRISE USE
+
+Commercial or enterprise use requires the Licensor's prior written permission,
+including use by or for a business, use in connection with commercial
+activities, and internal enterprise use. Contact the Licensor through the
+project's official repository to request permission. If a separate written
+agreement is granted, its terms govern to the extent they conflict with this
+license.
+
+3. MODIFICATIONS AND CONTRIBUTIONS
+
+If you modify the Software, including for private use, you must promptly notify
+the Licensor and contribute the complete corresponding source code of your
+modifications back to the project. Submit a pull request through the project's
+official repository and notify the Licensor there; if that is unavailable,
+contact the Licensor through the repository's published contact channel to
+arrange delivery. Configuration files and independent application code that
+only use the Software's public interfaces are not modifications to the
+Software solely by reason of that use.
+
+You must have the rights necessary to submit your modifications. You grant the
+Licensor a perpetual, worldwide, non-exclusive, irrevocable, royalty-free right
+to use, reproduce, modify, distribute, sublicense and otherwise exploit the
+contributed modifications in any form and under any license. You retain
+ownership of your modifications, subject to the Licensor's rights in the
+underlying Software and the rights granted here.
+
+4. RESERVATION AND TERMINATION
+
+No rights are granted by implication. You may not remove copyright notices or
+use the Licensor's name or trademarks to imply endorsement. Your rights under
+this license terminate automatically if you breach its terms. On termination,
+stop using and distributing the Software and delete your copies, except as
+required by law. Sections 3 through 6 survive termination. Rights previously
+granted under a different license are not revoked by this license.
+
+5. DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
+NONINFRINGEMENT. YOU ASSUME ALL RISK ARISING FROM ITS USE. TO THE MAXIMUM
+EXTENT PERMITTED BY LAW, THE LICENSOR AND CONTRIBUTORS ARE NOT LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES,
+INCLUDING LOSS OF DATA, PROFITS OR BUSINESS, ARISING FROM THE SOFTWARE OR ITS
+USE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. NOTHING HERE EXCLUDES
+LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED.
+
+6. INDEMNITY
+
+To the maximum extent permitted by applicable law, you agree to defend,
+indemnify and hold harmless the Licensor and contributors against third-party
+claims, damages, liabilities, costs and reasonable legal fees arising from
+your use, modification or distribution of the Software, your applications,
+or your breach of this license, except to the extent caused by the indemnified
+party's own conduct for which indemnification cannot lawfully be required.

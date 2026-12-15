@@ -1,0 +1,20 @@
+{
+  "name": "nr-dynamic-menu-framework",
+  "version": "1.0.0",
+  "description": "Framework-independent, JSON-driven navigation menus",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "unpkg": "dist/nr-dynamic-menu.js",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc && esbuild src/index.ts --bundle --format=iife --global-name=NRDynamicMenu --target=es2016 --outfile=dist/nr-dynamic-menu.js",
+    "test": "npm run build && node --test tests/*.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0",
+    "typescript": "^6.0.3"
+  },
+  "license": "SEE LICENSE IN LICENSE.txt"
+}

@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "items": [
+    { "id": "all", "label": "Shop all", "href": "/" },
+    { "id": "drinks", "label": "Drinks", "children": [
+      { "id": "warm-drinks", "label": "Warm drinks", "children": [
+        { "id": "coffee", "label": "Coffee", "href": "/category/coffee" },
+        { "id": "tea", "label": "Tea", "href": "/category/tea" }
+      ] }
+    ] },
+    { "id": "pantry", "label": "Pantry", "children": [
+      { "id": "breakfast", "label": "Breakfast", "href": "/category/breakfast" },
+      { "id": "treats", "label": "Treats", "children": [
+        { "id": "sweets", "label": "Sweets", "href": "/category/sweets" }
+      ] }
+    ] },
+    { "id": "cart", "label": "Your cart", "href": "/cart" }
+  ]
+}
